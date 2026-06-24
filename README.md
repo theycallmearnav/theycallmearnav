@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**theycallmearnav/theycallmearnav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [Arnav](https://github.com/YOUR_USERNAME), a full-stack developer from India.
 
-Here are some ideas to get you started:
+I build Discord bots, web applications, and developer tools that solve real problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of my work revolves around **TypeScript, Node.js, React, PostgreSQL, and Next.js**. Recently, I've been exploring AI and modern cloud technologies.
+
+My biggest project is **NEXUS**, an all-in-one Discord management platform focused on security, automation, and moderation.
+
+I'm always learning, building, and shipping new ideas. Check out my [Portfolio](https://arnavbadola.vercel.app/).
+
+### Fun Facts
+ Owner Of Quantum Devs
+ Musicophile
+ Working out
+ Developing more skills
+
+> *"404 limits not found."*
+
