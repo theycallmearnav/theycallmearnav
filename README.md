@@ -11,10 +11,10 @@ My biggest project is **NEXUS**, an all-in-one Discord management platform focus
 I'm always learning, building, and shipping new ideas. Check out my [Portfolio](https://arnavbadola.vercel.app/).
 
 ### Fun Facts
- Owner Of Quantum Devs
- Musicophile
- Working out
- Developing more skills
+ Owner Of Quantum Devs                                                                                                                                                     
+ Musicophile                                                                                                                                                               
+ Working out                                                                                                                                                               
+ Developing more skills                                                                                                                                                   
 
 > *"404 limits not found."*
 
